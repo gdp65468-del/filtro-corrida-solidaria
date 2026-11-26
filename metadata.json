@@ -1,0 +1,6 @@
+{
+  "name": "Moldifytro",
+  "description": "Filtro de moldura interativo no navegador para colocar sua foto na campanha Ciclismo Jovem, baixar em alta resolução e compartilhar no GitHub Pages.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
